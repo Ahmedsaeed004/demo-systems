@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أنظمة إدارة جاهزة — ديمو مباشر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#151a35; --muted:#6c7492; --line:#e6e8f2; --bg:#f4f5fb; --brand:#4338ca; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:'Cairo',Tahoma,Arial,sans-serif; line-height:1.7; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: -.5px; }
+  .sub { color: var(--muted); font-size: 15px; margin: 0 0 28px; }
+  .cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
+  a.card { display:block; background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px; text-decoration:none; color:inherit; box-shadow:0 1px 2px rgba(21,26,53,.05), 0 14px 30px -24px rgba(21,26,53,.5); transition:.15s; }
+  a.card:hover { border-color:#c7c9f5; transform: translateY(-2px); }
+  .tag { display:inline-block; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+  .tag.ph { background:#e4f4f1; color:#0d7268; }
+  .tag.tu { background:#eef0ff; color:#4338ca; }
+  h2 { font-size:19px; margin:0 0 6px; }
+  p { margin:0; font-size:14px; color:var(--muted); }
+  .go { display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:14px; font-weight:700; color:var(--brand); }
+  .note { margin-top:28px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; font-size:13px; color:var(--muted); }
+  .note b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>أنظمة إدارة جاهزة — ديمو مباشر</h1>
+  <p class="sub">نظامين شغالين فعلاً، من غير سيرفر. كل تعديل بتعمله بيتحفظ على المتصفح اللي بتفتح منه، ولو رجعت تاني هتلاقي كل حاجة زي ما سبتها.</p>
+
+  <div class="cards">
+    <a class="card" href="pharmacy.html">
+      <span class="tag ph">صيدلية</span>
+      <h2>إدارة صيدلية</h2>
+      <p>مخزون بالباركود وتواريخ الانتهاء، نقطة بيع بخصم وطباعة فاتورة، موردين وفواتير مشتريات، وتقارير مبيعات وأرباح.</p>
+      <span class="go">افتح النظام ←</span>
+    </a>
+    <a class="card" href="tutoring.html">
+      <span class="tag tu">سنتر دروس</span>
+      <h2>إدارة سنتر دروس</h2>
+      <p>طلاب ومجموعات ومواعيد، حضور وغياب لكل حصة، اشتراكات ومتأخرات، وتقارير تحصيل وحضور. متصمم للموبايل أولًا.</p>
+      <span class="go">افتح النظام ←</span>
+    </a>
+  </div>
+
+  <div class="note">
+    <b>عن الحفظ:</b> البيانات بتتخزن في متصفحك (localStorage) على نفس الجهاز — يعني كل جهاز أو متصفح ليه بياناته، ومفيش مزامنة بينهم.
+    مسح بيانات المتصفح بيرجّع النظام للبيانات التجريبية من الأول، وفي إعدادات الصيدلية زر «إرجاع البيانات التجريبية».
+    كل الأسماء والأصناف والأرقام تجريبية.
+  </div>
+</div>
+</body>
+</html>
